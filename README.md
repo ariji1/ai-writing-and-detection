@@ -49,9 +49,9 @@ cp -r ai-writing-and-detection/skills/ai-writing-and-detection ~/.agents/skills/
 
 ## What's Inside
 
-- `skills/ai-writing-and-detection/SKILL.md` — Core evidence rules (detector false-positive limits, Liang et al. non-native bias, Weber-Wulff 14-tool evaluation, durable vs. historical tells), 3 actionable workflows (text/citation audit, truth-preserving prose rewrite, detection/watermark fact-checking), and a verified line-range index.
-- `skills/ai-writing-and-detection/references/tells-cheatsheet.md` — Quick lookup tables for hard provenance artifacts (`utm_source=`, placeholders, `oaicite`, leaked markdown), citation audit checklist, prose tells, and signs of human writing.
-- `skills/ai-writing-and-detection/references/ai-writing-and-detection-research.md` — Complete 3,007-line research dossier covering all 78 sections of `Wikipedia:Signs of AI writing`, `Artificial intelligence content detection`, claim-vs-source cross-checks, and all 141 referenced sources.
+- `skills/ai-writing-and-detection/SKILL.md`: Core evidence rules (detector false-positive limits, Liang et al. non-native bias, Weber-Wulff 14-tool evaluation, durable vs. historical tells), 3 actionable workflows (text/citation audit, truth-preserving prose rewrite, detection/watermark fact-checking), and a verified line-range index.
+- `skills/ai-writing-and-detection/references/tells-cheatsheet.md`: Quick lookup tables for hard provenance artifacts (`utm_source=`, placeholders, `oaicite`, leaked markdown), citation audit checklist, prose tells, and signs of human writing.
+- `skills/ai-writing-and-detection/references/ai-writing-and-detection-research.md`: Complete 3,007-line research dossier covering all 78 sections of `Wikipedia:Signs of AI writing`, `Artificial intelligence content detection`, claim-vs-source cross-checks, and all 141 referenced sources.
 
 ---
 
