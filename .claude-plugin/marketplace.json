@@ -1,0 +1,14 @@
+{
+  "name": "ariji1-ai-writing",
+  "description": "Skills for auditing AI writing tells, citations, and detection evidence",
+  "owner": {
+    "name": "Arijit Mukherjee"
+  },
+  "plugins": [
+    {
+      "name": "ai-writing-and-detection",
+      "source": "./",
+      "description": "Evidence-backed skill and 141-source Wikipedia dossier for AI writing tells, citation auditing, prose editing, and detection research."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ai-writing-and-detection",
+  "description": "Evidence-backed skill and 141-source Wikipedia dossier for spotting AI writing tells, auditing citations, de-AI-ifying prose without inventing facts, and evaluating AI detectors & watermarks.",
+  "author": {
+    "name": "Arijit Mukherjee",
+    "url": "https://github.com/ariji1"
+  },
+  "homepage": "https://github.com/ariji1/ai-writing-and-detection",
+  "license": "CC-BY-SA-4.0"
+}
